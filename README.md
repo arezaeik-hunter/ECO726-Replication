@@ -5,7 +5,7 @@ Replication and Python extension of Jones & Marinescu (2022), ECO 726.
 ## Folder layout
 
     PROJECT/                  <- MAIN FOLDER (run the Jupyter notebook from here)
-    ├── alaska_replication_extension_python.ipynb
+    ├── alaska_replication_extension.ipynb
     ├── Data/                 IPUMS_main.dta, MORG_main.dta
     ├── Results/              created by the notebook
     └── Analysis/             <- run Stata from here
